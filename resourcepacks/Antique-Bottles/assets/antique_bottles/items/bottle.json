@@ -1,0 +1,55 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "index": 0,
+    "cases": [
+      {
+        "when": "plain",
+        "model": {
+          "type": "minecraft:model",
+          "model": "antique_bottles:item/wine_bottle_realistic"
+        }
+      },
+      {
+        "when": "labeled",
+        "model": {
+          "type": "minecraft:model",
+          "model": "antique_bottles:item/wine_bottle_labeled"
+        }
+      },
+      {
+        "when": "corked",
+        "model": {
+          "type": "minecraft:model",
+          "model": "antique_bottles:item/wine_bottle_realistic_corked"
+        }
+      },
+      {
+        "when": "labeled_corked",
+        "model": {
+          "type": "minecraft:model",
+          "model": "antique_bottles:item/wine_bottle_labeled_corked"
+        }
+      },
+      {
+        "when": "waxed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "antique_bottles:item/wine_bottle_realistic_waxed"
+        }
+      },
+      {
+        "when": "labeled_waxed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "antique_bottles:item/wine_bottle_labeled_waxed"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "antique_bottles:item/wine_bottle_realistic"
+    }
+  }
+}
